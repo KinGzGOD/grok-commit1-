@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-commit"
+version = "1.0.0"
+description = "Draft Conventional Commits messages and explain git diffs with the Grok API."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "KinGzGOD" }]
+keywords = ["grok", "git", "conventional-commits", "cli", "xai"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KinGzGOD/grok-commit1-"
+Documentation = "https://docs.x.ai/developers/quickstart"
+Source = "https://github.com/KinGzGOD/grok-commit1-"
+
+[project.scripts]
+grok-commit = "grok_commit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
